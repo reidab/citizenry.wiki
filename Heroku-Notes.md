@@ -1,0 +1,5 @@
+## Notes, gotchas, tips, and tricks for deploying citizenry on [Heroku](http://heroku.com)
+
+1. Does the SSL certificate path need to be set to something custom?
+2. Using sql-based search until we can write a heroku-compatible sphinx module.
+3. Other things?
