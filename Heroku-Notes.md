@@ -2,4 +2,6 @@
 
 1. Does the SSL certificate path need to be set to something custom?
 2. Using sql-based search until we can write a heroku-compatible sphinx module.
-3. Other things?
+3. Adding pg gem for postgresql support
+4. Hoptoad? Not sure if this is optional, how to disable if so.
+5. Other things?
