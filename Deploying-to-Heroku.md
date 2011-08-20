@@ -1,3 +1,5 @@
+### This documentation is WIP and currently quite incomplete. Use at your own risk.
+
 ## Change your .gitignore file
 settings.yml needs to be in your repository to deploy to Heroku. Remove this line from your .gitignore file.
 
