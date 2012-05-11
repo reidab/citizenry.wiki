@@ -1,4 +1,4 @@
-The following instructions document the changes required to run Citizenry on Heroku.
+The following instructions document the changes required to deploy Citizenry on Heroku.
 
 ## Grab the source
 
