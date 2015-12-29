@@ -11,4 +11,4 @@
 * [MadeInCincy](http://madeincincy.com/)
 * [WeWorkInPHX](http://weworkinphx.com/)
 * [teKC](http://tekc.org)
-* [SpaceCoastNext](http://spacecoastnext.com)
+* [SpaceCoastNext](http://www.spacecoastnext.com)
