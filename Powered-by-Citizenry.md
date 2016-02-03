@@ -6,7 +6,6 @@
 * [We Work in Atlanta](http://weworkinatlanta.com/)
 * [We Work in PVD](http://weworkinprovidence.com/)
 * [ATL Tech](http://atl-tech.org/)
-* [We Work in Jax](http://www.weworkinjax.com/projects)
 * [WeCreate (TriCities)](http://wecreate.tc/)
 * [MadeInCincy](http://madeincincy.com/)
 * [WeWorkInPHX](http://weworkinphx.com/)
