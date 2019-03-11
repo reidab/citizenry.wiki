@@ -1,5 +1,5 @@
 * [ePDX](http://epdx.org)
-* [We Work in Philly](http://weworkinphilly.com/)
+* [We Work in Philly](http://www.weworkinphilly.com/)
 * [MadeInCincy](http://madeincincy.com/)
 * [WeWorkInPHX](http://weworkinphx.com/)
 * [teKC](http://tekc.org)
